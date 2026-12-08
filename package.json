@@ -1,0 +1,121 @@
+{
+  "name": "@movekit-dev/muscle-map",
+  "version": "1.0.0",
+  "description": "Interactive anatomical SVG muscle map for React, React Native (Expo / react-native-svg), and shadcn/ui, aligned 1:1 with MoveKit's 16 canonical exercise muscles.",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/esm/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js"
+    },
+    "./web": {
+      "types": "./dist/esm/web.d.ts",
+      "import": "./dist/esm/web.js",
+      "require": "./dist/cjs/web.js"
+    },
+    "./native": {
+      "types": "./dist/esm/native.d.ts",
+      "import": "./dist/esm/native.js",
+      "require": "./dist/cjs/native.js"
+    },
+    "./core": {
+      "types": "./dist/esm/core.d.ts",
+      "import": "./dist/esm/core.js",
+      "require": "./dist/cjs/core.js"
+    },
+    "./muscles": {
+      "types": "./dist/esm/muscles.d.ts",
+      "import": "./dist/esm/muscles.js",
+      "require": "./dist/cjs/muscles.js"
+    },
+    "./paths": {
+      "types": "./dist/esm/paths.d.ts",
+      "import": "./dist/esm/paths.js",
+      "require": "./dist/cjs/paths.js"
+    },
+    "./movekit": {
+      "types": "./dist/esm/movekit.d.ts",
+      "import": "./dist/esm/movekit.js",
+      "require": "./dist/cjs/movekit.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "registry",
+    "registry.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "clean": "node -e \"import('node:fs').then(fs => fs.rmSync('dist', { recursive: true, force: true }))\"",
+    "build": "npm run clean && tsc -p tsconfig.esm.json && tsc -p tsconfig.cjs.json && node scripts/finalize-dist.mjs && node scripts/build-registry.mjs && node scripts/build-demo.mjs",
+    "typecheck": "tsc -p tsconfig.esm.json --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": "*",
+    "react-native-svg": ">=13.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "react-native": {
+      "optional": true
+    },
+    "react-native-svg": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-native": "^0.79.7",
+    "react-native-svg": "^15.11.0",
+    "typescript": "^5.8.0"
+  },
+  "keywords": [
+    "muscle-map",
+    "body-highlighter",
+    "anatomy",
+    "svg",
+    "react",
+    "react-native",
+    "expo",
+    "react-native-svg",
+    "shadcn",
+    "fitness",
+    "fitness-app",
+    "workout",
+    "workout-app",
+    "exercise-database",
+    "movekit",
+    "typescript"
+  ],
+  "homepage": "https://github.com/movekit-dev/muscle-map#readme",
+  "bugs": {
+    "url": "https://github.com/movekit-dev/muscle-map/issues",
+    "email": "hello@movekit.com"
+  },
+  "author": "MoveKit <hello@movekit.com> (https://movekit.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/movekit-dev/muscle-map.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

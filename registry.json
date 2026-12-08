@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "movekit",
+  "homepage": "https://github.com/movekit-dev/muscle-map",
+  "items": [
+    {
+      "name": "muscle-map",
+      "type": "registry:ui",
+      "title": "MoveKit Muscle Map",
+      "description": "Interactive front and back anatomical SVG muscle map aligned 1:1 with MoveKit's 16 canonical exercise muscles, including view toggle, selection state, and accessible controls.",
+      "author": "MoveKit <https://movekit.com>",
+      "dependencies": [
+        "@movekit-dev/muscle-map@^1.0.0"
+      ],
+      "files": [
+        {
+          "path": "registry/movekit/muscle-map/muscle-map.tsx",
+          "type": "registry:ui",
+          "target": "components/ui/muscle-map.tsx"
+        }
+      ]
+    }
+  ]
+}

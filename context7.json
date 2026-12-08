@@ -1,0 +1,16 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "@movekit-dev/muscle-map",
+  "description": "Interactive anatomical SVG muscle map for React, React Native (Expo / react-native-svg), and shadcn/ui, aligned 1:1 with MoveKit's 16 canonical exercise muscles.",
+  "branch": "main",
+  "excludeFolders": [
+    "dist",
+    "node_modules",
+    "assets",
+    "test",
+    "scripts"
+  ],
+  "excludeFiles": [
+    "package-lock.json"
+  ]
+}

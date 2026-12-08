@@ -1,0 +1,61 @@
+export {
+  MUSCLE_GROUPS,
+  MUSCLE_SLUGS,
+  MUSCLES,
+  MUSCLE_BY_NAME,
+  MUSCLE_BY_SLUG,
+  isMuscleGroup,
+  normalizeMuscle,
+  isMuscleVisibleOnSide,
+  type MuscleGroup,
+  type MuscleSlug,
+  type BodySide,
+  type MuscleView,
+  type MuscleRegion,
+  type MuscleMeta,
+} from "./muscles.js";
+
+export {
+  MUSCLE_MAP_VIEWBOX,
+  MUSCLE_MAP_WIDTH,
+  MUSCLE_MAP_HEIGHT,
+  BODY_SILHOUETTES,
+  FRONT_MUSCLE_PATHS,
+  BACK_MUSCLE_PATHS,
+  MUSCLE_PATHS,
+  getMusclesForSide,
+  getMusclePaths,
+  type BodySilhouette,
+} from "./paths.js";
+
+export {
+  LIGHT_PALETTE,
+  DARK_PALETTE,
+  resolvePalette,
+  blendHexColor,
+  normalizeMuscleSet,
+  normalizeHighlightMap,
+  resolveMuscleVisual,
+  type MuscleMapTheme,
+  type MuscleHighlightValue,
+  type MuscleHighlightInput,
+  type MuscleMapPalette,
+  type PaletteOverrides,
+  type ResolvedMuscleState,
+  type ResolvedMuscleVisual,
+} from "./colors.js";
+
+export {
+  MOVEKIT_CATALOG_URL,
+  filterExercisesByMuscle,
+  getMuscleIntensityMap,
+  getExerciseHighlights,
+  groupExercisesByMuscle,
+  type MoveKitExerciseLike,
+  type MuscleRoleFilter,
+  type MuscleMatchMode,
+  type MuscleHighlightLevel,
+  type FilterExercisesOptions,
+  type MuscleIntensityEntry,
+  type MuscleIntensityOptions,
+} from "./movekit.js";
