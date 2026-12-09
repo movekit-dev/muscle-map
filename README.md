@@ -5,7 +5,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6.svg)](https://www.typescriptlang.org/)
 [![Expo Go & New Architecture](https://img.shields.io/badge/Expo%20Go%20%26%20RN%20Fabric-ready-10b981.svg)](#react-native--expo)
 
-Interactive front and back anatomical SVG muscle map for **React**, **React Native (Expo / `react-native-svg`)**, and **shadcn/ui**, mapped 1:1 to [MoveKit](https://movekit.com/packs?utm_source=github&utm_medium=readme&utm_campaign=muscle-map)'s 16 canonical exercise muscles and 697 3D exercise animations.
+Interactive front and back anatomical SVG muscle map for **React**, **React Native (Expo / `react-native-svg`)**, and **shadcn/ui**, mapped 1:1 to [MoveKit](https://movekit.com/packs?utm_source=github&utm_medium=readme&utm_campaign=muscle-map)'s <!-- movekit:muscles -->16<!-- /movekit:muscles --> canonical exercise muscles and <!-- movekit:count -->697<!-- /movekit:count --> 3D exercise animations.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/movekit-dev/muscle-map/main/assets/muscle-map-preview.png" alt="MoveKit Muscle Map front and back SVG anatomy in light and dark themes" width="100%" />
@@ -15,7 +15,7 @@ Interactive front and back anatomical SVG muscle map for **React**, **React Nati
 
 Existing npm body highlighters give you raw body polygons, but leave you maintaining your own muscle alias tables, workout heatmap math, and exercise catalog joins. `@movekit-dev/muscle-map` ships:
 
-- **Original MIT-licensed vector anatomy:** symmetrical front and back silhouettes covering all 16 canonical MoveKit muscles (`Chest`, `Back`, `Lower Back`, `Trapezius`, `Shoulders`, `Biceps`, `Triceps`, `Forearms`, `Core`, `Glutes`, `Quadriceps`, `Hamstrings`, `Adductors`, `Calves`, `Tibialis`, `Neck`).
+- **Original MIT-licensed vector anatomy:** symmetrical front and back silhouettes covering all <!-- movekit:muscles -->16<!-- /movekit:muscles --> canonical MoveKit muscles (`Chest`, `Back`, `Lower Back`, `Trapezius`, `Shoulders`, `Biceps`, `Triceps`, `Forearms`, `Core`, `Glutes`, `Quadriceps`, `Hamstrings`, `Adductors`, `Calves`, `Tibialis`, `Neck`).
 - **One package for Web, React Native, and headless code:** React web component (`@movekit-dev/muscle-map`), `react-native-svg` Expo/Fabric component (`@movekit-dev/muscle-map/native`), and zero-dependency core paths & taxonomy (`@movekit-dev/muscle-map/core`).
 - **Built-in shadcn/ui CLI support:** install directly into Tailwind/Next.js projects with a single `npx shadcn@latest add` command.
 - **Native MoveKit catalog helpers:** `filterExercisesByMuscle`, `getMuscleIntensityMap`, `getExerciseHighlights`, and `normalizeMuscle` work directly against `https://movekit.com/catalog.json` and the [`movekit`](https://github.com/movekit-dev/movekit) SDK with zero glue code.
@@ -85,7 +85,7 @@ export function MuscleFilter() {
 
 ## Pairing with MoveKit 3D Exercise Animations
 
-Every muscle click or workout log maps straight to MoveKit's 697 3D looping exercise animations (`primaryMuscles` and `secondaryMuscles`). Works keyless with `movekit` or `https://movekit.com/catalog.json`.
+Every muscle click or workout log maps straight to MoveKit's <!-- movekit:count -->697<!-- /movekit:count --> 3D looping exercise animations (`primaryMuscles` and `secondaryMuscles`). Works keyless with `movekit` or `https://movekit.com/catalog.json`.
 
 ```bash
 npm install @movekit-dev/muscle-map movekit
@@ -142,7 +142,7 @@ export function WorkoutBuilder() {
 }
 ```
 
-Need clean, watermark-free H.264 3D MP4 animations and first-frame posters for all 16 muscles? Browse [MoveKit Exercise Packs](https://movekit.com/packs?utm_source=github&utm_medium=readme&utm_campaign=muscle-map).
+Need clean, watermark-free H.264 3D MP4 animations and first-frame posters for all <!-- movekit:muscles -->16<!-- /movekit:muscles --> muscles? Browse [MoveKit Exercise Packs](https://movekit.com/packs?utm_source=github&utm_medium=readme&utm_campaign=muscle-map).
 
 ---
 
@@ -225,7 +225,7 @@ normalizeMuscle("lats"); // "Back"
 
 ---
 
-## Canonical 16 MoveKit Muscles
+## Canonical <!-- movekit:muscles -->16<!-- /movekit:muscles --> MoveKit Muscles
 
 | Muscle (`MuscleGroup`) | Slug (`MuscleSlug`) | View | Region |
 | --- | --- | --- | --- |
@@ -250,7 +250,7 @@ normalizeMuscle("lats"); // "Back"
 
 ## Static Demo
 
-Open [`docs/index.html`](./docs/index.html) directly in any browser (zero build step) to click through all 16 muscles, toggle light/dark mode, preview workout presets, and filter live MoveKit exercises.
+Open [`docs/index.html`](./docs/index.html) directly in any browser (zero build step) to click through all <!-- movekit:muscles -->16<!-- /movekit:muscles --> muscles, toggle light/dark mode, preview workout presets, and filter live MoveKit exercises.
 
 ---
 

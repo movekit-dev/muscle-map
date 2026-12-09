@@ -4,7 +4,7 @@ import {
   type MuscleGroup,
 } from "./muscles.js";
 
-/** Public CC BY 4.0 MoveKit exercise catalog URL (697 exercises, no API key required). */
+/** Public CC BY 4.0 MoveKit exercise catalog URL (no API key required). */
 export const MOVEKIT_CATALOG_URL = "https://movekit.com/catalog.json" as const;
 
 /** Minimal exercise shape compatible with MoveKit's catalog, SDK, and exercise-database JSON. */
