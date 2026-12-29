@@ -5,7 +5,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6.svg)](https://www.typescriptlang.org/)
 [![Expo Go & New Architecture](https://img.shields.io/badge/Expo%20Go%20%26%20RN%20Fabric-ready-10b981.svg)](#react-native--expo)
 
-Interactive front and back anatomical SVG muscle map for **React**, **React Native (Expo / `react-native-svg`)**, and **shadcn/ui**, mapped 1:1 to [MoveKit](https://movekit.com/packs?utm_source=github&utm_medium=readme&utm_campaign=muscle-map)'s <!-- movekit:muscles -->16<!-- /movekit:muscles --> canonical exercise muscles and <!-- movekit:count -->711<!-- /movekit:count --> 3D exercise animations.
+Interactive front and back anatomical SVG muscle map for **React**, **React Native (Expo / `react-native-svg`)**, and **shadcn/ui**, mapped 1:1 to [MoveKit](https://movekit.com/packs?utm_source=github&utm_medium=readme&utm_campaign=muscle-map)'s <!-- movekit:muscles -->16<!-- /movekit:muscles --> canonical exercise muscles and <!-- movekit:count -->787<!-- /movekit:count --> 3D exercise animations.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/movekit-dev/muscle-map/main/assets/muscle-map-preview.png" alt="MoveKit Muscle Map front and back SVG anatomy in light and dark themes" width="100%" />
@@ -85,7 +85,7 @@ export function MuscleFilter() {
 
 ## Pairing with MoveKit 3D Exercise Animations
 
-Every muscle click or workout log maps straight to MoveKit's <!-- movekit:count -->711<!-- /movekit:count --> 3D looping exercise animations (`primaryMuscles` and `secondaryMuscles`). Works keyless with `movekit` or `https://movekit.com/catalog.json`.
+Every muscle click or workout log maps straight to MoveKit's <!-- movekit:count -->787<!-- /movekit:count --> 3D looping exercise animations (`primaryMuscles` and `secondaryMuscles`). Works keyless with `movekit` or `https://movekit.com/catalog.json`.
 
 ```bash
 npm install @movekit-dev/muscle-map movekit
